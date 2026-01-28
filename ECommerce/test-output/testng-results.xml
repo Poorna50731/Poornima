@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[verification of cart text is done]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-01-23T10:01:35 IST" name="Default suite" finished-at="2026-01-23T10:01:58 IST" duration-ms="22335">
+    <groups>
+    </groups>
+    <test started-at="2026-01-23T10:01:35 IST" name="Default test" finished-at="2026-01-23T10:01:58 IST" duration-ms="22335">
+      <class name="VerificationTestclass">
+        <test-method is-config="true" signature="precondition()[pri:0, instance:VerificationTestclass@6302bbb1]" started-at="2026-01-23T10:01:35 IST" name="precondition" finished-at="2026-01-23T10:01:43 IST" duration-ms="7717" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- precondition -->
+        <test-method signature="searchButtonValidation()[pri:0, instance:VerificationTestclass@6302bbb1]" started-at="2026-01-23T10:01:43 IST" name="searchButtonValidation" finished-at="2026-01-23T10:01:43 IST" duration-ms="85" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchButtonValidation -->
+        <test-method is-config="true" signature="postcondition()[pri:0, instance:VerificationTestclass@6302bbb1]" started-at="2026-01-23T10:01:43 IST" name="postcondition" finished-at="2026-01-23T10:01:44 IST" duration-ms="393" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- postcondition -->
+        <test-method is-config="true" signature="precondition()[pri:0, instance:VerificationTestclass@6302bbb1]" started-at="2026-01-23T10:01:44 IST" name="precondition" finished-at="2026-01-23T10:01:49 IST" duration-ms="5471" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- precondition -->
+        <test-method signature="verifyCart()[pri:0, instance:VerificationTestclass@6302bbb1]" started-at="2026-01-23T10:01:49 IST" name="verifyCart" finished-at="2026-01-23T10:01:49 IST" duration-ms="45" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[verification of cart text is done]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- verifyCart -->
+        <test-method is-config="true" signature="postcondition()[pri:0, instance:VerificationTestclass@6302bbb1]" started-at="2026-01-23T10:01:49 IST" name="postcondition" finished-at="2026-01-23T10:01:49 IST" duration-ms="330" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- postcondition -->
+        <test-method is-config="true" signature="precondition()[pri:0, instance:VerificationTestclass@6302bbb1]" started-at="2026-01-23T10:01:49 IST" name="precondition" finished-at="2026-01-23T10:01:52 IST" duration-ms="2518" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- precondition -->
+        <test-method signature="verifyElementDisplayed()[pri:0, instance:VerificationTestclass@6302bbb1]" started-at="2026-01-23T10:01:52 IST" name="verifyElementDisplayed" finished-at="2026-01-23T10:01:57 IST" duration-ms="5371" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyElementDisplayed -->
+        <test-method is-config="true" signature="postcondition()[pri:0, instance:VerificationTestclass@6302bbb1]" started-at="2026-01-23T10:01:57 IST" name="postcondition" finished-at="2026-01-23T10:01:58 IST" duration-ms="328" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- postcondition -->
+      </class> <!-- VerificationTestclass -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
